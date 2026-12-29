@@ -3,8 +3,7 @@
 Bu doküman, **Level Designer** ve **3D Modelci** ekibinin `GameScene` haritasındaki tüm odaları, ölçüleri, kapı bağlantılarını ve prop yerleşimlerini net bir şekilde görebilmesi için hazırlanmıştır.
 
 > [!TIP]
-> **Paylaşım Klasörü:** Tüm yüksek çözünürlüklü PNG görselleri (toplam 14 adet — 7 Shaderli + 7 Shadersiz Düz) proje içinde doğrudan paylaşılabilir şekilde kaydedilmiştir:
-> `Assets/LevelDesign_Handoff/`
+> Tüm yüksek çözünürlüklü PNG görselleri (7 Shaderli + 7 Shadersiz Düz) bu klasörün içinde (`README.md` ile aynı dizinde) yer almaktadır.
 
 ---
 
@@ -15,11 +14,9 @@ Bu doküman, **Level Designer** ve **3D Modelci** ekibinin `GameScene` haritası
 - **Tavan & Kiriş Yüksekliği:** Ana tavan `6.0m`, tavan kirişleri `4.0m`
 - **Shadersiz Düz Renk Kodu:** Açık Gri = Duvarlar | Orta Gri = Zemin | **Mavi** = Kapılar | **Bej** = Mobilya & Proplar
 
-````carousel
-![Üstten Kroki — Shadersiz Düz (Mimari Plan)](C:\Users\ASUS\.gemini\antigravity\brain\7ab9b7f3-e3b3-473c-95dc-e1d49ec46fa7\02_TopDown_Unshaded.png)
-<!-- slide -->
-![Üstten Kroki — Shaderli (Oyun İçi Aydınlatma & Painterly Noir)](C:\Users\ASUS\.gemini\antigravity\brain\7ab9b7f3-e3b3-473c-95dc-e1d49ec46fa7\01_TopDown_Shaded.png)
-````
+| Shadersiz Düz (Mimari Plan) | Shaderli (Oyun İçi Painterly Noir) |
+| :---: | :---: |
+| ![Üstten Kroki — Shadersiz Düz](./02_TopDown_Unshaded.png) | ![Üstten Kroki — Shaderli](./01_TopDown_Shaded.png) |
 
 ---
 
@@ -37,66 +34,61 @@ Bu doküman, **Level Designer** ve **3D Modelci** ekibinin `GameScene` haritası
 
 ---
 
-## 3. Oda Oda Perspektif Görünümleri (Shadersiz Düz & Shaderli)
+## 3. Oda Oda Perspektif Görünümleri
 
 ### A. Ana Salon (Main Hall)
+
 > [!NOTE]
 > Shadersiz düz görünümde ortada görünen eğik prizma, oyun içinde pencereden süzülen **volumetrik ışık huzmesi (`Light_Shafts`)** mesh'idir; katı bir mobilya değildir.
 
-````carousel
-![Ana Salon — Shadersiz Düz](C:\Users\ASUS\.gemini\antigravity\brain\7ab9b7f3-e3b3-473c-95dc-e1d49ec46fa7\03_MainHall_Unshaded.png)
-<!-- slide -->
-![Ana Salon — Shaderli](C:\Users\ASUS\.gemini\antigravity\brain\7ab9b7f3-e3b3-473c-95dc-e1d49ec46fa7\03_MainHall_Shaded.png)
-````
+| Shadersiz Düz | Shaderli |
+| :---: | :---: |
+| ![Ana Salon — Shadersiz Düz](./03_MainHall_Unshaded.png) | ![Ana Salon — Shaderli](./03_MainHall_Shaded.png) |
 
 ---
 
 ### B. Dedektif Ofisi (Detective Office — Güney-Batı)
-````carousel
-![Dedektif Ofisi — Shadersiz Düz](C:\Users\ASUS\.gemini\antigravity\brain\7ab9b7f3-e3b3-473c-95dc-e1d49ec46fa7\04_DetectiveOffice_Unshaded.png)
-<!-- slide -->
-![Dedektif Ofisi — Shaderli](C:\Users\ASUS\.gemini\antigravity\brain\7ab9b7f3-e3b3-473c-95dc-e1d49ec46fa7\04_DetectiveOffice_Shaded.png)
-````
+
+| Shadersiz Düz | Shaderli |
+| :---: | :---: |
+| ![Dedektif Ofisi — Shadersiz Düz](./04_DetectiveOffice_Unshaded.png) | ![Dedektif Ofisi — Shaderli](./04_DetectiveOffice_Shaded.png) |
 
 ---
 
 ### C. Nezarethaneler & Hücre Koridoru (Holding Cells — Batı)
-````carousel
-![Nezarethaneler — Shadersiz Düz](C:\Users\ASUS\.gemini\antigravity\brain\7ab9b7f3-e3b3-473c-95dc-e1d49ec46fa7\05_HoldingCells_Unshaded.png)
-<!-- slide -->
-![Nezarethaneler — Shaderli](C:\Users\ASUS\.gemini\antigravity\brain\7ab9b7f3-e3b3-473c-95dc-e1d49ec46fa7\05_HoldingCells_Shaded.png)
-````
+
+| Shadersiz Düz | Shaderli |
+| :---: | :---: |
+| ![Nezarethaneler — Shadersiz Düz](./05_HoldingCells_Unshaded.png) | ![Nezarethaneler — Shaderli](./05_HoldingCells_Shaded.png) |
 
 ---
 
 ### D. Sorgu Odası (Interrogation Room — Güney-Doğu)
-````carousel
-![Sorgu Odası — Shadersiz Düz](C:\Users\ASUS\.gemini\antigravity\brain\7ab9b7f3-e3b3-473c-95dc-e1d49ec46fa7\06_InterrogationRoom_Unshaded.png)
-<!-- slide -->
-![Sorgu Odası — Shaderli](C:\Users\ASUS\.gemini\antigravity\brain\7ab9b7f3-e3b3-473c-95dc-e1d49ec46fa7\06_InterrogationRoom_Shaded.png)
-````
+
+| Shadersiz Düz | Shaderli |
+| :---: | :---: |
+| ![Sorgu Odası — Shadersiz Düz](./06_InterrogationRoom_Unshaded.png) | ![Sorgu Odası — Shaderli](./06_InterrogationRoom_Shaded.png) |
 
 ---
 
 ### E. Karakol Girişi / Lobi (Precinct Entrance — Doğu Orta)
-````carousel
-![Karakol Girişi / Lobi — Shadersiz Düz](C:\Users\ASUS\.gemini\antigravity\brain\7ab9b7f3-e3b3-473c-95dc-e1d49ec46fa7\07_PrecinctEntrance_Unshaded.png)
-<!-- slide -->
-![Karakol Girişi / Lobi — Shaderli](C:\Users\ASUS\.gemini\antigravity\brain\7ab9b7f3-e3b3-473c-95dc-e1d49ec46fa7\07_PrecinctEntrance_Shaded.png)
-````
+
+| Shadersiz Düz | Shaderli |
+| :---: | :---: |
+| ![Karakol Girişi — Shadersiz Düz](./07_PrecinctEntrance_Unshaded.png) | ![Karakol Girişi — Shaderli](./07_PrecinctEntrance_Shaded.png) |
 
 ---
 
 ### F. Tuvalet / Lavabo (Restroom — Kuzey-Doğu)
-````carousel
-![Tuvalet — Shadersiz Düz](C:\Users\ASUS\.gemini\antigravity\brain\7ab9b7f3-e3b3-473c-95dc-e1d49ec46fa7\08_Restroom_Unshaded.png)
-<!-- slide -->
-![Tuvalet — Shaderli](C:\Users\ASUS\.gemini\antigravity\brain\7ab9b7f3-e3b3-473c-95dc-e1d49ec46fa7\08_Restroom_Shaded.png)
-````
+
+| Shadersiz Düz | Shaderli |
+| :---: | :---: |
+| ![Tuvalet — Shadersiz Düz](./08_Restroom_Unshaded.png) | ![Tuvalet — Shaderli](./08_Restroom_Shaded.png) |
 
 ---
 
 ## 4. Modelci & Level Designer İçin Teknik Referans
+
 - **Birim Sistemi:** `1 Unity Unit = 1 Metre`
 - **Tavan & Kirişler:** Duvarlar `6.0m` yüksekliğe çıkar, kirişler `Y = 4.0m` seviyesinde yer alır. Yeni tavan/duvar propları tasarlarken `4.0m` kiriş altı boşluğuna dikkat edilmelidir.
 - **Pencere Tipleri:** `Arch_NoirWindow_Blinds` (jaluzili ofis/sorgu pencereleri) ve `Arch_NoirWindow_Barred` (parmaklıklı ana salon pencereleri).
